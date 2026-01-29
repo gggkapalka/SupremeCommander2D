@@ -1,0 +1,68 @@
+<Window x:Class="SupremeCommander2D.MainMenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SupremeCommander2D" Width="560" Height="420"
+        WindowStartupLocation="CenterScreen"
+        Background="#0A0A0A"
+        Foreground="#E6E6E6">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="SUPREME COMMANDER 2D" FontSize="28" FontWeight="Bold" Margin="0,0,0,18"/>
+
+        <StackPanel Grid.Row="1" Orientation="Vertical" VerticalAlignment="Top" Margin="0,6,0,0">
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Text="Faction" Width="160" VerticalAlignment="Center"/>
+                <ComboBox x:Name="FactionBox" Width="260" SelectedIndex="0">
+                    <ComboBoxItem Content="UEF"/>
+                    <ComboBoxItem Content="Cybran"/>
+                    <ComboBoxItem Content="Aeon"/>
+                </ComboBox>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Text="Enemies" Width="160" VerticalAlignment="Center"/>
+                <ComboBox x:Name="EnemiesBox" Width="260" SelectedIndex="1">
+                    <ComboBoxItem Content="1"/>
+                    <ComboBoxItem Content="2"/>
+                </ComboBox>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Text="Map" Width="160" VerticalAlignment="Center"/>
+                <ComboBox x:Name="MapBox" Width="260" SelectedIndex="0">
+                    <ComboBoxItem Content="Map 1"/>
+                    <ComboBoxItem Content="Map 2"/>
+                </ComboBox>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Text="Difficulty" Width="160" VerticalAlignment="Center"/>
+                <ComboBox x:Name="DiffBox" Width="260" SelectedIndex="1">
+                    <ComboBoxItem Content="Easy"/>
+                    <ComboBoxItem Content="Normal"/>
+                    <ComboBoxItem Content="Hard"/>
+                </ComboBox>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Text="Game speed" Width="160" VerticalAlignment="Center"/>
+                <ComboBox x:Name="SpeedBox" Width="260" SelectedIndex="0">
+                    <ComboBoxItem Content="Normal"/>
+                    <ComboBoxItem Content="Fast"/>
+                </ComboBox>
+            </StackPanel>
+
+            <TextBlock Text="Controls: WASD move, Mouse wheel zoom, Q+RMB attack-move, U upgrade, P pause, O speed" Opacity="0.75" Margin="0,16,0,0" TextWrapping="Wrap"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Exit" Width="120" Margin="0,0,10,0" Click="Exit_Click"/>
+            <Button Content="Start" Width="120" Click="Start_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
